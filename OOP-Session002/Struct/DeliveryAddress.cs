@@ -8,14 +8,20 @@ namespace OOP_Session002.Struct
     {
         public string City;
         public string Street;
-        public int BuildingNumber;
+        public string BuildingNumber;
 
 
-        public DeliveryAddress(string city, string street, int buildingNumber)
+        public DeliveryAddress(string city, string street, string buildingNumber)
         {
             this.City = city;
             this.Street = street;
             this.BuildingNumber = buildingNumber;
+        }
+
+        public DeliveryAddress(string city, string street)
+        {
+            this.City = city;
+            this.Street = street;
         }
 
         public override string ToString()

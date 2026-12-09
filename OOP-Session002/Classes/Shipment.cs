@@ -78,7 +78,7 @@ namespace OOP_Session002.Classes
                 }
             }
         }
-        public decimal EstimatedCost
+        public virtual decimal EstimatedCost
         {
             get { return deliveryFee + ((decimal)weight * 5); }
         }
